@@ -1,0 +1,157 @@
+# Development reference facts for Winter Storm Uri (CF Industries, LSB Industries).
+#
+# Purpose: a seed for the gold Level-2 dossier and a checklist for annotators. NOT gold labels.
+# status values:
+#   verified_full_filing - quote found verbatim in the full filing text collected by `stormlens collect`
+#                          (10 Dec 2026); still needs a human label before it is gold
+#   unverified           - not found in the collected text (e.g. slide decks); check by hand before use
+# All quotes are from public SEC filings or issuer press releases.
+
+event_id: uri_2021
+facts:
+  - id: CF-01
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: 8-K exhibit 99.1 (Q1 2021 earnings release)
+    filed: 2021-05-05
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000132440421000011/cf-05052021_ex991xearnings.htm
+    quote: "The net settlement of the natural gas purchase contracts resulted in the Company receiving prevailing market prices for the natural gas, resulting in a gain of $112 million."
+    claim: {cause: gas_contract, scope: component, direction: gain, certainty: actual, value: 112, unit: USDm}
+    note: First public quantification. A component, not the storm's net effect.
+    status: verified_full_filing
+  - id: CF-02
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: 8-K exhibit 99.1
+    filed: 2021-05-05
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000132440421000011/cf-05052021_ex991xearnings.htm
+    quote: "Plant outages generated higher costs for the Company related to fixed cost write-offs and higher maintenance expenses."
+    claim: {cause: cost, scope: component, direction: loss, certainty: actual, value: null, unit: null}
+    status: verified_full_filing
+  - id: CF-03
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: 8-K exhibit 99.1
+    filed: 2021-05-05
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000132440421000011/cf-05052021_ex991xearnings.htm
+    quote: "temporarily restricting the availability of natural gas into several of the Company's manufacturing complexes, which resulted in lower gross ammonia production"
+    claim: {cause: operations, scope: component, direction: loss, certainty: actual, value: null, unit: null}
+    note: Complexes are not named, so facility-level outcomes for CF need other sources.
+    status: verified_full_filing
+  - id: CF-04
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: 8-K exhibit 99.1 (CEO quote)
+    filed: 2021-05-05
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000132440421000011/cf-05052021_ex991xearnings.htm
+    quote: "This would have been an extremely costly event had the team not responded quickly, and effectively mitigated the higher costs and lost production we were facing"
+    relation: {kind: offsets, from: [CF-02, CF-03], to: CF-01}
+    status: verified_full_filing
+  - id: CF-05
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: 10-Q Q1 2021
+    filed: 2021-05-06
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000132440421000015/cf-20210331.htm
+    quote: "We recognized a $112 million gain on the net settlement of certain natural gas contracts with our suppliers in February 2021 due to Winter Storm Uri, which is included in cost of sales."
+    claim: {cause: gas_contract, booked_line: cost_of_sales, scope: component, direction: gain, certainty: actual, value: 112, unit: USDm, period_type: quarter}
+    note: Restatement of CF-01 (same effect). Shows cause vs booked line.
+    status: verified_full_filing
+  - id: CF-06
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: 10-Q Q1 2021
+    filed: 2021-05-06
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000132440421000015/cf-20210331.htm
+    quote: "Sales volume was lower due to the impact of lower production due to reduced plant operating rates or the temporary idling of certain plants due to Winter Storm Uri and maintenance and repair activity."
+    claim: {cause: sales, scope: component, direction: loss, certainty: actual, value: null, unit: null}
+    note: Mixed cause (storm and maintenance), so no storm-only value even though a net-sales effect is quantified elsewhere.
+    status: verified_full_filing
+  - id: CF-07
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: 10-Q Q2 2021
+    filed: 2021-08
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000132440421000021/cf-20210630.htm
+    quote: "As a result of Winter Storm Uri, the daily closing price at the Henry Hub reached a high of $23.61 per MMBtu on February 18, 2021."
+    distractor: market_price
+    note: Market benchmark, not CF's cost. EIA reports $23.86 on 17 Feb from a different data source; CF's Oklahoma plants buy at regional hubs that went far higher.
+    status: verified_full_filing
+  - id: CF-08
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: 10-Q Q3 2021
+    filed: 2021-11
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000132440421000032/cf-20210930.htm
+    quote: "partially offset by the impact of the $112 million gain on the net settlement of certain natural gas contracts in February 2021"
+    claim: {cause: gas_contract, scope: component, direction: gain, certainty: actual, value: 112, unit: USDm, period_type: year_to_date}
+    note: Nine-month restatement. Adding it to CF-01/CF-05 would double count.
+    status: verified_full_filing
+  - id: CF-09
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: 10-Q Q3 2021
+    filed: 2021-11
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000132440421000032/cf-20210930.htm
+    quote: "During the nine months ended September 30, 2021, to meet customer obligations, we purchased 201,000 tons of granular urea for $71 million, which we sold to customers for $68 million."
+    note: Hard case. Covers Uri, Q3 weather and maintenance; the storm's share is not stated (context or mixed-cause claim with null value).
+    status: verified_full_filing
+  - id: CF-10
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: 10-Q Q1 2021 (granular urea segment)
+    filed: 2021-05-06
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000132440421000015/cf-20210331.htm
+    quote: "due to the impact of Winter Storm Uri, we experienced lower production during the first quarter of 2021 and purchased 97 thousand tons of granular urea for $33 million to meet obligations to customers, which was sold for $32 million"
+    claim: {cause: cost, scope: component, direction: loss, certainty: actual, value: 33, unit: USDm, metric: purchased replacement urea}
+    note: Two further effects in the same sentence (lower production; the $1 million margin loss on resale). Unlike CF-09, this one is explicitly attributed to Uri.
+    status: verified_full_filing
+  - id: CF-11
+    issuer: CF Industries Holdings, Inc.
+    cik: 1324404
+    document: Q1 2021 investor presentation, slides 6-7
+    filed: 2021-05-06
+    url: https://www.sec.gov/Archives/edgar/data/1324404/000110465921061883/tm2115314d1_ex99-1.htm
+    quote: null
+    note: About 100,000 tons of lost ammonia production; Oklahoma average gas cost $2.57/MMBtu. From earlier notes; the slide deck's text was not captured, so check by hand.
+    status: unverified
+  - id: LXU-01
+    issuer: LSB Industries, Inc.
+    cik: 60714
+    document: 10-K FY2020 (recent developments)
+    filed: 2021-02-25
+    url: https://www.sec.gov/Archives/edgar/data/60714/000156459021008804/lxu-10k_20201231.htm
+    quote: "Also, as a result of unprecedented cold weather conditions, on February 17, 2021, the primary natural gas supplier to our El Dorado Facility asserted a claim of force majeure and materially restricted the supply of gas to the facility."
+    claim: {cause: operations, scope: component, direction: loss, certainty: actual, facility: El Dorado, value: null, unit: null}
+    note: Arkansas plant missed by the snowfall-state screen; the station-anomaly screen flags it. Also in LSB's 23 Feb 2021 press release.
+    status: verified_full_filing
+  - id: LXU-02
+    issuer: LSB Industries, Inc.
+    cik: 60714
+    document: 10-K FY2020 (recent developments)
+    filed: 2021-02-25
+    url: https://www.sec.gov/Archives/edgar/data/60714/000156459021008804/lxu-10k_20201231.htm
+    quote: "On February 21, 2021, we began the phased restart of our Pryor Facility, which was taken out of service on February 12, 2021 after extreme cold weather caused a surge in natural gas prices in the region, along with the curtailment of gas distribution by the operator of the pipeline that supplies natural gas to the facility."
+    claim: {cause: operations, scope: component, direction: loss, certainty: actual, facility: Pryor, value: 9, unit: days, metric: plant out of service (12-21 Feb)}
+    note: The 9 days is derived from two dates; an annotator may prefer value null. Decide in the practice round.
+    status: verified_full_filing
+  - id: LXU-03
+    issuer: LSB Industries, Inc.
+    cik: 60714
+    document: 10-Q Q1 2021 (first disclosure; repeated in the Q2 and Q3 10-Qs)
+    filed: 2021-04-29
+    url: https://www.sec.gov/Archives/edgar/data/60714/000156459021021940/lxu-10q_20210331.htm
+    quote: "we settled all of our natural gas forward contracts and certain volume purchase commitments and recognized a realized gain of approximately $6.8 million"
+    claim: {cause: gas_contract, scope: component, direction: gain, certainty: estimated, value: 6.8, unit: USDm}
+    note: Same pattern as CF-01 at a second company.
+    status: verified_full_filing
+
+market_observations:   # inputs for the gas layer (market-side records), not company outcomes
+  - hub: ONEOK Gas Transportation (OGT), Oklahoma
+    date: 2021-02-17
+    price_usd_per_mmbtu: 1192
+    source: EIA Natural Gas Weekly Update, 18 Feb 2021 (citing NGI)
+  - hub: OGT
+    date: 2021-02-01/2021-02-07
+    price_usd_per_mmbtu: 2.91
+    source: EIA Today in Energy 47016 (first week of February)

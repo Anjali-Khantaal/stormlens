@@ -1,0 +1,32 @@
+# HOLDOUT. Frozen before any Beryl filing was opened. `stormlens collect` refuses to run on this event
+# until development is finished and the unlock is recorded with `--unlock-holdout "<reason>"`.
+event_id: beryl_2024
+name: "Hurricane Beryl (July 2024, Texas landfall)"
+hazard_type: hurricane_wind
+names: ["Hurricane Beryl", "Beryl", "July 2024 hurricane", "hurricane"]
+window_start: 2024-07-07
+window_end: 2024-07-10
+disclosure_start: 2024-07-07
+disclosure_end: 2024-11-15
+role: holdout
+holdout_locked: true
+hazard:
+  element: WSF5                   # fastest 5-second wind gust, m/s
+  comparator: ">="
+  threshold: 22.0
+  min_days: 1
+  station_radius_km: 50
+  max_stations: 3
+facilities:
+  states: ["TX", "LA"]
+  naics_prefixes: ["2211", "324", "325"]   # power generation, refining, chemicals
+snowfall_states_baseline: []
+forms: ["8-K", "10-Q", "10-K", "6-K", "40-F"]
+control_issuers: 3
+sampling:
+  size: 40
+  seed: "beryl-2024-holdout-v1"
+  max_issuer_share: 0.30
+  recheck_share: 0.2              # ~32 passages relabelled later to check consistency
+notes: >
+  Mid-2024 events may be in current models' training data; the masked-number probe is mandatory here.

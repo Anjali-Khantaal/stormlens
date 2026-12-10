@@ -1,0 +1,35 @@
+# Development event. Parameters below were chosen during development (with knowledge of the CF/LSB cases);
+# report them as such. Do not tune them further against the gold labels.
+event_id: uri_2021
+name: "February 2021 winter storm (Winter Storm Uri)"
+hazard_type: extreme_cold
+names: ["Winter Storm Uri", "Uri", "February 2021 winter storm", "winter storm", "winter storms", "extreme cold",
+        "unprecedented cold", "historically cold", "cold weather", "winter weather", "February weather event",
+        "freeze", "freeze-offs", "polar vortex"]
+window_start: 2021-02-10
+window_end: 2021-02-20
+disclosure_start: 2021-02-10      # includes FY2020 10-Ks filed in late February (subsequent-events notes)
+disclosure_end: 2021-11-15        # through Q3 10-Qs, which restate year-to-date figures
+role: development
+hazard:
+  element: TMIN                   # daily minimum temperature, deg C
+  comparator: "<="
+  threshold: -12.0
+  min_days: 2
+  baseline_years: 10              # same 10-20 Feb window in 2011-2020
+  min_anomaly: -8.0               # window minimum at least 8 C colder than the station's typical window minimum
+  station_radius_km: 60
+  max_stations: 3
+facilities:
+  subparts: ["G"]                 # EPA GHGRP Subpart G: ammonia manufacturing
+  # no NAICS filter: Subpart G alone identifies ammonia producers (some report other primary NAICS codes)
+snowfall_states_baseline: [AZ, CO, KS, NM, OK, TX]   # states with snowfall in the 14 Feb NWS bulletin: a simple baseline screen
+forms: ["8-K", "10-Q", "10-K", "6-K", "40-F"]
+control_issuers: 3                # same-sector SEC filers outside the watchlist, for negatives
+sampling:
+  size: 40                        # pilot; increase and re-run `sample --force` to extend (before labelling)
+  seed: "uri-2021-v3"
+  max_issuer_share: 0.30
+  recheck_share: 0.2              # ~32 passages relabelled later to check consistency
+  anchors:                        # known challenge cases, added on top and reported separately
+    - "daily closing price at the Henry Hub reached a high of $23.61"

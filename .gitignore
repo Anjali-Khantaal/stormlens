@@ -1,0 +1,10 @@
+work/
+.cache/
+reports/
+mlruns/
+*.duckdb
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/

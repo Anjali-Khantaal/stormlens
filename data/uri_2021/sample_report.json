@@ -1,0 +1,49 @@
+{
+ "targets": {
+  "likely_impact": 20,
+  "hn_market_price": 4,
+  "hn_generic_risk": 3,
+  "hn_other_period": 3,
+  "hn_unrelated_offset": 4,
+  "background": 6
+ },
+ "achieved": {
+  "hn_other_period": 3,
+  "hn_generic_risk": 3,
+  "likely_impact": 20,
+  "hn_market_price": 4,
+  "hn_unrelated_offset": 4,
+  "background": 6
+ },
+ "shortfall": {},
+ "issuer_cap": 12,
+ "anchors": 1,
+ "size": 41,
+ "pool_size": 8654,
+ "pool_strata": {
+  "background": 8078,
+  "hn_unrelated_offset": 236,
+  "hn_market_price": 140,
+  "likely_impact": 122,
+  "hn_generic_risk": 60,
+  "hn_other_period": 18
+ },
+ "issuers": {
+  "AdvanSix Inc.": 4,
+  "CF Industries Holdings, Inc.": 13,
+  "CVR Partners, LP": 5,
+  "LSB Industries, Inc.": 7,
+  "MOSAIC CO": 6,
+  "Nutrien Ltd.": 6
+ },
+ "doc_types": {
+  "10-K": 12,
+  "10-Q": 12,
+  "EX-99.1": 11,
+  "EX-99.2": 2,
+  "8-K": 2,
+  "40-F": 1,
+  "6-K": 1
+ },
+ "recheck": 9
+}

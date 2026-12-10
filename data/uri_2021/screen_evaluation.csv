@@ -1,0 +1,10 @@
+screen,budget,flagged,facility_recall,issuer_recall,false_alert_facilities,missed_facilities
+snowfall_state,5,5,0.0,0.0,5,"[""1003993"", ""1005867""]"
+snowfall_state,10,7,0.5,1.0,6,"[""1003993""]"
+snowfall_state,12,7,0.5,1.0,6,"[""1003993""]"
+hazard,5,5,0.0,0.0,5,"[""1003993"", ""1005867""]"
+hazard,10,10,1.0,1.0,8,[]
+hazard,12,12,1.0,1.0,10,[]
+hazard_plus_gas,5,5,0.0,0.0,5,"[""1003993"", ""1005867""]"
+hazard_plus_gas,10,10,1.0,1.0,8,[]
+hazard_plus_gas,12,12,1.0,1.0,10,[]

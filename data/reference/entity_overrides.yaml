@@ -1,0 +1,23 @@
+# Manual owner -> SEC filer mappings, applied before automatic matching. Keys are owner names as they
+# appear in the facility registry (matching ignores case, punctuation and suffixes like Inc/LLC).
+# CIKs below were checked against the issuers' EDGAR filing URLs.
+"CF Industries Holdings Inc": {cik: 1324404, issuer: "CF Industries Holdings, Inc."}
+"CF Industries Inc": {cik: 1324404, issuer: "CF Industries Holdings, Inc."}
+"Coffeyville Resources": {cik: 1425292, issuer: "CVR Partners, LP"}
+"Coffeyville Resources Nitrogen Fertilizers LLC": {cik: 1425292, issuer: "CVR Partners, LP"}
+"CVR Partners LP": {cik: 1425292, issuer: "CVR Partners, LP"}
+"LSB Industries Inc": {cik: 60714, issuer: "LSB Industries, Inc."}
+"Nutrien Ltd": {cik: 1725964, issuer: "Nutrien Ltd."}
+"Koch Industries Inc": {cik: null, status: private}
+# Owner names as they appear in EPA's Reported Parent Companies file (reporting year 2020):
+"Agrium US Inc": {cik: 1725964, issuer: "Nutrien Ltd."}                 # Agrium merged into Nutrien (2018)
+"PCS Nitrogen Fertilizer LP": {cik: 1725964, issuer: "Nutrien Ltd."}    # PotashCorp merged into Nutrien (2018)
+"Potash Holding Co Inc": {cik: 1725964, issuer: "Nutrien Ltd."}
+"CVR Energy Inc": {cik: 1425292, issuer: "CVR Partners, LP"}            # its only ammonia plants (Coffeyville, East Dubuque) are CVR Partners'
+"Dyno Nobel Holdings USA Inc": {cik: null, status: "no SEC filings (parent Incitec Pivot reports in Australia)"}
+"OCI NV": {cik: null, status: "no SEC filings (Euronext-listed)"}
+"Fortigen LLC": {cik: null, status: private}
+"Green Valley Chemical Corp": {cik: null, status: private}
+"Davis Mining & Manufacturing Inc": {cik: null, status: private}
+"JR Simplot Co": {cik: null, status: private}
+"Basin Electric Power Cooperative": {cik: null, status: "cooperative, no SEC equity filings"}

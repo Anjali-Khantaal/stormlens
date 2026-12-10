@@ -1,0 +1,17 @@
+parent,cik,issuer,method,score,status
+ADVANSIX INC,1673985.0,AdvanSix Inc.,exact,100.0,resolved
+AGRIUM US INC,1725964.0,Nutrien Ltd.,override,100.0,resolved
+BASIN ELECTRIC POWER COOPERATIVE,,BASIN ELECTRIC POWER COOPERATIVE,override,100.0,"cooperative, no SEC equity filings"
+CF INDUSTRIES HOLDINGS INC,1324404.0,"CF Industries Holdings, Inc.",override,100.0,resolved
+CVR ENERGY INC,1425292.0,"CVR Partners, LP",override,100.0,resolved
+DAVIS MINING & MANUFACTURING INC,,DAVIS MINING & MANUFACTURING INC,override,100.0,private
+DYNO NOBEL HOLDINGS USA INC,,DYNO NOBEL HOLDINGS USA INC,override,100.0,no SEC filings (parent Incitec Pivot reports in Australia)
+FORTIGEN LLC,,FORTIGEN LLC,override,100.0,private
+GREEN VALLEY CHEMICAL CORP,,GREEN VALLEY CHEMICAL CORP,override,100.0,private
+JR SIMPLOT CO,,JR SIMPLOT CO,override,100.0,private
+KOCH INDUSTRIES INC,,KOCH INDUSTRIES INC,override,100.0,private
+LSB INDUSTRIES INC,60714.0,"LSB Industries, Inc.",override,100.0,resolved
+OCI NV,,OCI NV,override,100.0,no SEC filings (Euronext-listed)
+PCS NITROGEN FERTILIZER LP,1725964.0,Nutrien Ltd.,override,100.0,resolved
+POTASH HOLDING CO INC,1725964.0,Nutrien Ltd.,override,100.0,resolved
+THE MOSAIC CO,1285785.0,MOSAIC CO,exact,100.0,resolved

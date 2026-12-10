@@ -1,0 +1,111 @@
+<View>
+  <Header value="$issuer · $form $doc_type · filed $filed · section: $section"/>
+  <Header value="Event: $event" size="5"/>
+  <Labels name="span" toName="text">
+    <Label value="Claim" background="#1b7f5c"/>
+    <Label value="market_price" background="#9e9e9e"/>
+    <Label value="forecast" background="#9e9e9e"/>
+    <Label value="other_period" background="#9e9e9e"/>
+    <Label value="generic_risk" background="#9e9e9e"/>
+    <Label value="unrelated_offset" background="#9e9e9e"/>
+  </Labels>
+  <Text name="text" value="$text" granularity="symbol"/>
+  <Relations>
+    <Relation value="offsets"/>
+    <Relation value="explains"/>
+  </Relations>
+  <Header value="Passage label" size="5"/>
+  <Choices name="passage_label" toName="text" choice="single-radio" required="true" layout="inline">
+    <Choice value="impact"/>
+    <Choice value="no_material_effect"/>
+    <Choice value="forecast"/>
+    <Choice value="context"/>
+  </Choices>
+  <View visibleWhen="region-selected" whenLabelValue="Claim">
+    <Header value="cause" size="6"/>
+    <Choices name="cause" toName="text" perRegion="true" choice="single-radio" required="true" whenTagName="span" whenLabelValue="Claim" layout="inline">
+      <Choice value="operations"/>
+      <Choice value="gas_contract"/>
+      <Choice value="cost"/>
+      <Choice value="sales"/>
+      <Choice value="insurance"/>
+      <Choice value="net_result"/>
+      <Choice value="other"/>
+    </Choices>
+  </View>
+  <View visibleWhen="region-selected" whenLabelValue="Claim">
+    <Header value="booked_line" size="6"/>
+    <Choices name="booked_line" toName="text" perRegion="true" choice="single-radio" required="true" whenTagName="span" whenLabelValue="Claim" layout="inline">
+      <Choice value="revenue"/>
+      <Choice value="cost_of_sales"/>
+      <Choice value="operating_expense"/>
+      <Choice value="other_income_expense"/>
+      <Choice value="not_stated"/>
+      <Choice value="not_financial"/>
+    </Choices>
+  </View>
+  <View visibleWhen="region-selected" whenLabelValue="Claim">
+    <Header value="scope" size="6"/>
+    <Choices name="scope" toName="text" perRegion="true" choice="single-radio" required="true" whenTagName="span" whenLabelValue="Claim" layout="inline">
+      <Choice value="component"/>
+      <Choice value="company_net"/>
+    </Choices>
+  </View>
+  <View visibleWhen="region-selected" whenLabelValue="Claim">
+    <Header value="direction" size="6"/>
+    <Choices name="direction" toName="text" perRegion="true" choice="single-radio" required="true" whenTagName="span" whenLabelValue="Claim" layout="inline">
+      <Choice value="gain"/>
+      <Choice value="loss"/>
+      <Choice value="mixed"/>
+      <Choice value="unknown"/>
+    </Choices>
+  </View>
+  <View visibleWhen="region-selected" whenLabelValue="Claim">
+    <Header value="certainty" size="6"/>
+    <Choices name="certainty" toName="text" perRegion="true" choice="single-radio" required="true" whenTagName="span" whenLabelValue="Claim" layout="inline">
+      <Choice value="actual"/>
+      <Choice value="estimated"/>
+      <Choice value="expected"/>
+    </Choices>
+  </View>
+  <View visibleWhen="region-selected" whenLabelValue="Claim">
+    <Header value="attribution" size="6"/>
+    <Choices name="attribution" toName="text" perRegion="true" choice="single-radio" required="true" whenTagName="span" whenLabelValue="Claim" layout="inline">
+      <Choice value="named_event"/>
+      <Choice value="dated_event"/>
+      <Choice value="implied"/>
+    </Choices>
+  </View>
+  <View visibleWhen="region-selected" whenLabelValue="Claim">
+    <Header value="period_type" size="6"/>
+    <Choices name="period_type" toName="text" perRegion="true" choice="single-radio" required="true" whenTagName="span" whenLabelValue="Claim" layout="inline">
+      <Choice value="event"/>
+      <Choice value="quarter"/>
+      <Choice value="year_to_date"/>
+      <Choice value="annual"/>
+      <Choice value="unknown"/>
+    </Choices>
+  </View>
+  <View visibleWhen="region-selected" whenLabelValue="Claim">
+    <Header value="unit" size="6"/>
+    <Choices name="unit" toName="text" perRegion="true" choice="single-radio" whenTagName="span" whenLabelValue="Claim" layout="inline">
+      <Choice value="USDm"/>
+      <Choice value="USD_per_MMBtu"/>
+      <Choice value="MMBtu"/>
+      <Choice value="tons"/>
+      <Choice value="metric_tonnes"/>
+      <Choice value="percent"/>
+      <Choice value="percentage_points"/>
+      <Choice value="days"/>
+    </Choices>
+  </View>
+  <View visibleWhen="region-selected" whenLabelValue="Claim">
+    <Header value="value (unsigned, normalized; leave empty if none)" size="6"/>
+    <TextArea name="value" toName="text" perRegion="true" maxSubmissions="1" whenTagName="span" whenLabelValue="Claim"/>
+    <Header value="facility (if named)" size="6"/>
+    <TextArea name="facility" toName="text" perRegion="true" maxSubmissions="1" whenTagName="span" whenLabelValue="Claim"/>
+    <Header value="metric (short name)" size="6"/>
+    <TextArea name="metric" toName="text" perRegion="true" maxSubmissions="1" whenTagName="span" whenLabelValue="Claim"/>
+  </View>
+  <TextArea name="notes" toName="text" placeholder="Notes (not scored)" maxSubmissions="1"/>
+</View>

@@ -1,0 +1,12 @@
+# FICTIONAL demo event used by `stormlens demo`. Not a real storm.
+event_id: demo_fictional
+name: "February freeze (fictional demo)"
+hazard_type: extreme_cold
+names: ["February freeze", "the freeze", "February 2030"]
+window_start: 2030-02-10
+window_end: 2030-02-20
+disclosure_start: 2030-02-10
+disclosure_end: 2030-11-15
+role: development
+hazard: {element: TMIN, comparator: "<=", threshold: -12.0, min_days: 2}
+snowfall_states_baseline: [OK, KS, TX]

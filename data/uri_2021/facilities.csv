@@ -1,0 +1,30 @@
+facility_id,name,state,latitude,longitude,issuer_cik,issuer,days_beyond,extreme_value,baseline_extreme,anomaly,hazard_exposed,gas_exposed,notices,hub_spike_ratio,score_snowfall_state,score_hazard,score_hazard_plus_gas,reported_impact
+1000630,ADVANSIX INCORPORATED - HOPEWELL,VA,37.1815,-77.1621,1673985.0,AdvanSix Inc.,0,-3.9,-6.7,2.8,False,False,0,,0.0,0.0,0.0,False
+1002380,AGRIUM US BORGER NITROGEN OPERATIONS,TX,35.6417,-101.4228,1725964.0,Nutrien Ltd.,7,-22.2,-8.3,-13.9,True,False,0,,1.0,13.9,13.9,False
+1002301,"CF INDUSTRIES NITROGEN, LLC - DONALDSONVILLE NITROGEN COMPLEX",LA,30.098563,-90.95599,1324404.0,"CF Industries Holdings, Inc.",0,-6.7,1.7,-8.4,False,False,0,,0.0,0.0,0.0,False
+1004183,"CF Industries Nitrogen, LLC - Yazoo City Facility",MS,32.904606,-90.383153,1324404.0,"CF Industries Holdings, Inc.",0,-9.4,-2.25,-7.2,False,False,0,,0.0,0.0,0.0,False
+1006005,"CF Industries Nitrogen, LLC-Port Neal Nitrogen Complex",IA,42.32786,-96.36489,1324404.0,"CF Industries Holdings, Inc.",11,-33.2,-21.6,-11.6,True,False,0,,0.0,11.6,11.6,False
+1007770,CHEROKEE NITROGEN,AL,34.80302,-87.93974,60714.0,"LSB Industries, Inc.",0,-11.0,-5.0,-6.0,False,False,0,,0.0,0.0,0.0,False
+1002170,COFFEYVILLE RESOURCES NITROGEN FERT.,KS,37.04536,-95.60517,1425292.0,"CVR Partners, LP",9,-26.6,-10.2,-16.4,True,False,0,,1.0,16.4,16.4,False
+1005924,Cheyenne Plant,WY,41.0949,-104.908,,,7,-26.7,-16.05,-10.6,True,False,0,,0.0,10.6,10.6,False
+1005766,Dyno Nobel,OR,45.9122,-122.8286,,,0,-3.3,-1.7,-1.6,False,False,0,,0.0,0.0,0.0,False
+1012698,Dyno Nobel Louisiana Ammonia LLC,LA,29.964789,-90.264625,,,0,-3.8,4.4,-8.2,False,False,0,,0.0,0.0,0.0,False
+1003993,EL DORADO CHEMICAL COMPANY,AR,33.26584,-92.688678,60714.0,"LSB Industries, Inc.",2,-15.0,-3.2,-11.8,True,False,0,,0.0,11.8,11.8,True
+1005502,"East Dubuque Nitrogen Fertilizers, LLC",IL,42.44311,-90.55686,1425292.0,"CVR Partners, LP",11,-26.1,-19.35,-6.8,False,False,0,,0.0,0.0,0.0,False
+1013265,Fortigen Geneva LLC,NE,40.53892,-97.58003,,,11,-32.2,-16.4,-15.8,True,False,0,,0.0,15.8,15.8,False
+1002790,GREEN VALLEY CHEMICAL CORP,IA,41.116582,-94.356756,,,11,-31.1,-20.3,-10.8,True,False,0,,0.0,10.8,10.8,False
+1002440,Great Plains Synfuels Plant,ND,47.360814,-101.838222,,,11,-36.0,-26.4,-9.6,True,False,0,,0.0,9.6,9.6,False
+1012918,Iowa Fertilizer Company,IA,40.69589,-91.23633,,,10,-23.8,-16.1,-7.7,False,False,0,,0.0,0.0,0.0,False
+1002407,KOCH FERITLIZER ENID LLC ENID NITROGEN PLT,OK,36.3791,-97.7613,,,9,-23.3,-8.9,-14.4,True,False,0,,1.0,14.4,14.4,False
+1006575,"KOCH FERTILIZER BEATRICE, LLC",NE,40.319088,-96.8414,,,11,-33.1,-16.95,-16.2,True,False,0,,0.0,16.2,16.2,False
+1006037,"KOCH FERTILIZER DODGE CITY, LLC",KS,37.777013,-99.929746,,,11,-26.7,-12.5,-14.2,True,False,0,,1.0,14.2,14.2,False
+1007046,"Koch Fertilizer Ft. Dodge, LLC",IA,42.499406,-94.017177,,,11,-33.2,-22.25,-11.0,True,False,0,,0.0,11.0,11.0,False
+1003489,PCS NITROGEN FERTILIZER LP - GEISMAR AGRICULTURAL NITROGEN & PHOSPHATE PLANT,LA,30.225784,-91.053154,1725964.0,Nutrien Ltd.,0,-6.7,1.7,-8.4,False,False,0,,0.0,0.0,0.0,False
+1004340,"PCS NITROGEN FERTILIZER, L.P.",GA,33.426976,-81.932898,1725964.0,Nutrien Ltd.,0,-2.7,-1.3,-1.4,False,False,0,,0.0,0.0,0.0,False
+1002229,"PCS Nitrogen Ohio, L.P.",OH,40.717499,-84.132274,1725964.0,Nutrien Ltd.,5,-20.0,-13.600000000000001,-6.4,False,False,0,,0.0,0.0,0.0,False
+1005867,PRYOR CHEMICAL COMPANY,OK,36.241247,-95.278349,60714.0,"LSB Industries, Inc.",8,-24.4,-10.0,-14.4,True,False,0,,1.0,14.4,14.4,True
+1003087,SIMPLOT PHOSPHATES,WY,41.5414,-109.131,,,6,-21.7,-13.899999999999999,-7.8,False,False,0,,0.0,0.0,0.0,False
+1005788,TERRA INTERNATIONAL (OKLAHOMA) INC,OK,36.43722,-99.47108,1324404.0,"CF Industries Holdings, Inc.",7,-25.0,-9.65,-15.3,True,False,0,,1.0,15.3,15.3,False
+1009795,Tampa Port Services,LA,30.08367,-90.91325,1285785.0,MOSAIC CO,0,-6.7,1.7,-8.4,False,False,0,,0.0,0.0,0.0,False
+1012789,US Nitrogen LLC,TN,36.1939,-83.00266,,,0,-7.8,-8.05,0.3,False,False,0,,0.0,0.0,0.0,False
+1002275,VERDIGRIS PLT,OK,36.233516,-95.719098,1324404.0,"CF Industries Holdings, Inc.",6,-23.2,-8.5,-14.7,True,False,0,,1.0,14.7,14.7,False
